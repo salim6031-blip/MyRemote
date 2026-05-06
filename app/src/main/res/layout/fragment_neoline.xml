@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.FragmentNeoline">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0E0D0D"
+        tools:context=".MainActivity">
+
+        <ImageButton
+            android:id="@+id/neoPowerBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/red"
+            android:src="@drawable/ic_power_white_24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/neoSpeedBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="80dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/gre"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/neoPowerBtn" />
+
+        <ImageButton
+            android:id="@+id/neoOscBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="80dp"
+            android:background="@drawable/gre"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/neoPowerBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+
+        <ImageButton
+            android:id="@+id/neoTimerBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="64dp"
+            android:background="@drawable/gre"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="@+id/neoSpeedBtn"
+            app:layout_constraintTop_toBottomOf="@+id/textView2" />
+
+        <ImageButton
+            android:id="@+id/neoModeBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="64dp"
+            android:background="@drawable/mode1"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="@+id/neoOscBtn"
+            app:layout_constraintTop_toBottomOf="@+id/textView3"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="SPEED"
+            android:textColor="#E1DBDB"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="@+id/neoSpeedBtn"
+            app:layout_constraintStart_toStartOf="@+id/neoSpeedBtn"
+            app:layout_constraintTop_toBottomOf="@+id/neoSpeedBtn" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="OSC"
+            android:textColor="#E1DBDB"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="@+id/neoOscBtn"
+            app:layout_constraintStart_toStartOf="@+id/neoOscBtn"
+            app:layout_constraintTop_toBottomOf="@+id/neoOscBtn" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="TIMER"
+            android:textColor="#E1DBDB"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="@+id/neoTimerBtn"
+            app:layout_constraintStart_toStartOf="@+id/neoTimerBtn"
+            app:layout_constraintTop_toBottomOf="@+id/neoTimerBtn" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="MODE"
+            android:textColor="#E1DBDB"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="@+id/neoModeBtn"
+            app:layout_constraintStart_toStartOf="@+id/neoModeBtn"
+            app:layout_constraintTop_toBottomOf="@+id/neoModeBtn" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="48dp"
+            android:text="NEOLINE"
+            android:textColor="#E1DBDB"
+            android:textSize="24sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

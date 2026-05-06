@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.Fragment5">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0E0D0D"
+        tools:context=".MainActivity">
+
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="60dp"
+            app:layout_constraintBottom_toTopOf="@+id/tvLgBackBtn"
+            app:layout_constraintEnd_toEndOf="@+id/tvLgQuideBtn"
+            app:layout_constraintStart_toStartOf="@+id/tvLgQuideBtn"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgQuideBtn"
+            app:srcCompat="@drawable/transparent_lg" />
+
+        <ImageButton
+            android:id="@+id/tvLgUpBtn"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#2533A9"
+            android:layout_width="90dp"
+            android:layout_height="44dp"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_baseline_arrow_drop_up"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.501"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgSettingsBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgDownBtn"
+            android:backgroundTint="#2533A9"
+            android:layout_width="90dp"
+            android:layout_height="44dp"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_baseline_arrow_drop_down"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="@+id/tvLgOkBtn"
+            app:layout_constraintStart_toStartOf="@+id/tvLgOkBtn"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgOkBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgLeftBtn"
+
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#2533A9"
+            android:layout_width="44dp"
+            android:layout_height="90dp"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_baseline_arrow_left"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgOkBtn"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgOkBtn"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgUpBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgRightBtn"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#2533A9"
+            android:layout_width="44dp"
+            android:layout_height="90dp"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_baseline_arrow_right"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgOkBtn"
+            app:layout_constraintStart_toEndOf="@+id/tvLgOkBtn"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgUpBtn" />
+
+        <Button
+            android:id="@+id/tvLgOkBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:backgroundTint="#2533A9"
+            android:text="OK"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="@+id/tvLgUpBtn"
+            app:layout_constraintStart_toStartOf="@+id/tvLgUpBtn"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgUpBtn" />
+
+        <Button
+            android:id="@+id/tvLgQuideBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="quide"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgUpBtn"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvLgUpBtn" />
+
+        <Button
+            android:id="@+id/tvLgQmenuBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:text="Q.menu"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgUpBtn"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvLgUpBtn" />
+
+        <Button
+            android:id="@+id/tvLgHomeBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:text="HOME"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgOkBtn"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvLgOkBtn" />
+
+        <Button
+            android:id="@+id/tvLgBackBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:text="back"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgDownBtn"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvLgDownBtn" />
+
+        <Button
+            android:id="@+id/tvLgExitBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#1B5E20"
+            android:text="exit"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintBottom_toBottomOf="@+id/tvLgDownBtn"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvLgDownBtn" />
+
+        <Button
+            android:id="@+id/tvLgFavBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:text="fav"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgAdBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgListBtn" />
+
+        <Button
+            android:id="@+id/tvLgAdBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="ad"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgSettingsBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgFavBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgFavBtn" />
+
+        <Button
+            android:id="@+id/tvLgSettingsBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="setting"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgSubtitleBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgAdBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgAdBtn" />
+
+        <Button
+            android:id="@+id/tvLgTextBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="text"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgTOptBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgRatioBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgRatioBtn" />
+
+        <Button
+            android:id="@+id/tvLgTOptBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="T.opt"
+            android:textColor="@color/white"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgTextBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgTextBtn" />
+
+        <Button
+            android:id="@+id/tvLgChmBtn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:text="ch-"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgChpBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgTvRadioBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgTvRadioBtn" />
+
+        <Button
+            android:id="@+id/tvLgChpBtn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:text="ch+"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgVolmBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgChmBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgChmBtn" />
+
+        <Button
+            android:id="@+id/tvLgVolmBtn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:text="vol-"
+            android:textColor="#FFFF00"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgVolpBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgChpBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgChpBtn" />
+
+        <Button
+            android:id="@+id/tvLgVolpBtn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:text="vol+"
+            android:textColor="#FFFF00"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgVolmBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgVolmBtn" />
+
+        <Button
+            android:id="@+id/tvLg1Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#01314D"
+            android:text="1"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg2Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgTvRadioBtn" />
+
+        <Button
+            android:id="@+id/tvLg2Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="2"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg3Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg1Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg1Btn" />
+
+        <Button
+            android:id="@+id/tvLg3Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="3"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg4Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg2Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg2Btn" />
+
+        <Button
+            android:id="@+id/tvLg4Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="4"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg5Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg3Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg3Btn" />
+
+        <Button
+            android:id="@+id/tvLg5Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="5"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg4Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg4Btn" />
+
+        <Button
+            android:id="@+id/tvLg6Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#01314D"
+            android:text="6"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg7Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLg1Btn" />
+
+        <Button
+            android:id="@+id/tvLg7Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="7"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg8Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg6Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg6Btn" />
+
+        <Button
+            android:id="@+id/tvLg8Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="8"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg9Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg7Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg7Btn" />
+
+        <Button
+            android:id="@+id/tvLg9Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="9"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLg0Btn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg8Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg8Btn" />
+
+        <Button
+            android:id="@+id/tvLg0Btn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:backgroundTint="#01314D"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLg9Btn"
+            app:layout_constraintTop_toTopOf="@+id/tvLg9Btn" />
+
+        <Button
+            android:id="@+id/tvLgEnergyBtn"
+            android:layout_width="64dp"
+            android:layout_height="44dp"
+            android:text="energy saving"
+            android:textColor="#4CFC57"
+            android:textSize="7sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgAVModeBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgMuteBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgMuteBtn" />
+
+        <Button
+            android:id="@+id/tvLgAVModeBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="AV Mode"
+            android:textSize="7sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgInputBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgEnergyBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgEnergyBtn" />
+
+        <Button
+            android:id="@+id/tvLgInputBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="input"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgAVModeBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgAVModeBtn" />
+
+        <Button
+            android:id="@+id/tvLgListBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:text="list"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgQViewBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgPwrBtn" />
+
+        <Button
+            android:id="@+id/tvLgQViewBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="Q.view"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgRatioBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgListBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgListBtn" />
+
+        <Button
+            android:id="@+id/tvLgRatioBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="ratio"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgTextBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgQViewBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgQViewBtn" />
+
+
+        <Button
+            android:id="@+id/tvLgSubtitleBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:text="s.title"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgInfoBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgSettingsBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgSettingsBtn" />
+
+        <Button
+            android:id="@+id/tvLgInfoBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+
+            android:text="info"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgSubtitleBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgSubtitleBtn" />
+
+        <Button
+            android:id="@+id/tvLgTvRadioBtn"
+            android:layout_width="70dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:text="tv/rad"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgChmBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgRedBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgRedBtn"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/design_default_color_error"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgGreenBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLgDownBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgGreenBtn"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:backgroundTint="#01BB09"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgYellowBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgRedBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgRedBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgYellowBtn"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:backgroundTint="#D3BE04"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgBlueBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgGreenBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgGreenBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgBlueBtn"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:backgroundTint="#0A3CF2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgYellowBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgYellowBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgPwrBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/purple_500"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgMuteBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_baseline_video_label_24" />
+
+        <ImageButton
+            android:id="@+id/tvLgMuteBtn"
+            android:layout_width="70dp"
+            android:layout_height="44dp"
+            android:backgroundTint="@color/purple_500"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgEnergyBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgPwrBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgPwrBtn"
+            app:srcCompat="@drawable/ic_baseline_volume_off" />
+
+        <ImageButton
+            android:id="@+id/tvLgPlayBtn"
+            android:layout_width="40dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pl"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgPauseBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgStopBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgStopBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgNextBtn"
+            android:layout_width="40dp"
+            android:layout_height="30dp"
+            android:background="@drawable/r"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgPrevBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgPrevBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgPrevBtn"
+            android:layout_width="40dp"
+            android:layout_height="30dp"
+            android:background="@drawable/l"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgNextBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgPauseBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgPauseBtn" />
+
+        <ImageButton
+            android:id="@+id/tvLgStopBtn"
+            android:layout_width="40dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/st"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgPlayBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvLg6Btn" />
+
+        <ImageButton
+            android:id="@+id/tvLgPauseBtn"
+            android:layout_width="40dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pa"
+            app:layout_constraintEnd_toStartOf="@+id/tvLgPrevBtn"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/tvLgPlayBtn"
+            app:layout_constraintTop_toTopOf="@+id/tvLgPlayBtn" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>
+
+

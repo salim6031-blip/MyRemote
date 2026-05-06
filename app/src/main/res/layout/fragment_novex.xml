@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.NovexFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0E0D0D"
+        tools:context=".MainActivity">
+
+        <ImageButton
+            android:id="@+id/novexcombiPwrBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/red"
+            android:src="@drawable/ic_power_white_24dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/novexramka"
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="26dp"
+            android:background="@drawable/control_frame"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/novexcombiMuteBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/b_mute"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/novexcombiPwrBtn" />
+
+        <ImageButton
+            android:id="@+id/novexcombiUpBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/b_arrow_up"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toStartOf="@+id/novexcombiMuteBtn"
+            app:layout_constraintStart_toEndOf="@+id/novexcombiPwrBtn"
+            app:layout_constraintTop_toTopOf="@+id/novexcombiPwrBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/novexcombiOkBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/b_ok"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="@+id/novexcombiUpBtn"
+            app:layout_constraintStart_toStartOf="@+id/novexcombiUpBtn"
+            app:layout_constraintTop_toBottomOf="@+id/novexcombiUpBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/novexcombiDownBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/b_arrow_down"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="@+id/novexcombiOkBtn"
+            app:layout_constraintStart_toStartOf="@+id/novexcombiOkBtn"
+            app:layout_constraintTop_toBottomOf="@+id/novexcombiOkBtn" />
+
+        <ImageButton
+            android:id="@+id/novexcombiLeftBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/b_arrow_left"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toStartOf="@+id/novexcombiOkBtn"
+            app:layout_constraintTop_toTopOf="@+id/novexcombiOkBtn" />
+
+        <ImageButton
+            android:id="@+id/novexcombiRightBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/b_arrow_right"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toEndOf="@+id/novexcombiOkBtn"
+            app:layout_constraintTop_toTopOf="@+id/novexcombiOkBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/novexcombiMouseBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/b_return"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="@+id/novexramka"
+            app:layout_constraintEnd_toEndOf="@+id/novexcombiPwrBtn"
+            app:layout_constraintStart_toStartOf="@+id/novexcombiPwrBtn"
+            app:layout_constraintTop_toTopOf="@+id/novexcombiDownBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageView
+            android:id="@+id/novexExit"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+
+            android:layout_marginTop="16dp"
+            android:background="@drawable/b_exit"
+            app:layout_constraintBottom_toBottomOf="@+id/novexramka"
+            app:layout_constraintEnd_toEndOf="@+id/novexcombiMuteBtn"
+            app:layout_constraintStart_toStartOf="@+id/novexcombiMuteBtn"
+            app:layout_constraintTop_toBottomOf="@+id/novexcombiOkBtn"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/novexramka"
+            app:layout_constraintVertical_bias="1.0"
+            tools:layout_editor_absoluteX="-51dp">
+
+            <ImageButton
+                android:id="@+id/novexnum1a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_1"
+                app:layout_constraintEnd_toStartOf="@+id/novexnum2a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum2a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum2a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/novexchlist"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum3a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_3"
+                app:layout_constraintStart_toEndOf="@+id/novexnum2a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum2a" />
+
+            <ImageButton
+                android:id="@+id/novexnum5a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_5"
+                app:layout_constraintEnd_toEndOf="@+id/novexnum2a"
+                app:layout_constraintStart_toEndOf="@+id/novexnum1a"
+                app:layout_constraintStart_toStartOf="@+id/novexnum2a"
+                app:layout_constraintTop_toBottomOf="@+id/novexnum2a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum4a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_4"
+                app:layout_constraintEnd_toStartOf="@+id/novexnum5a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum5a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum7a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_7"
+                app:layout_constraintEnd_toStartOf="@+id/novexnum8a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum8a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum8a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_8"
+                app:layout_constraintEnd_toEndOf="@+id/novexnum5a"
+                app:layout_constraintStart_toStartOf="@+id/novexnum5a"
+                app:layout_constraintTop_toBottomOf="@+id/novexnum5a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum9a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_9"
+                app:layout_constraintStart_toEndOf="@+id/novexnum8a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum8a" />
+
+            <ImageButton
+                android:id="@+id/novexnum0a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_0"
+                app:layout_constraintEnd_toEndOf="@+id/novexnum8a"
+                app:layout_constraintStart_toStartOf="@+id/novexnum8a"
+                app:layout_constraintTop_toBottomOf="@+id/novexnum8a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexhdmi1"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/hdmi1"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_ch_minus"
+                app:layout_constraintStart_toStartOf="@+id/novexb_ch_minus"
+                app:layout_constraintTop_toTopOf="@+id/novexnum0a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexsource"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/source"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_vol_minus"
+                app:layout_constraintStart_toStartOf="@+id/novexb_vol_minus"
+                app:layout_constraintTop_toTopOf="@+id/novexnum0a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexnum6a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_6"
+                app:layout_constraintStart_toEndOf="@+id/novexnum5a"
+                app:layout_constraintTop_toTopOf="@+id/novexnum5a" />
+
+            <ImageButton
+                android:id="@+id/novexb_vol_long"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/b_long_vol_ch"
+                app:layout_constraintBottom_toBottomOf="@+id/novexnum9a"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/novexnum3a" />
+
+            <ImageButton
+                android:id="@+id/novexb_vol_plus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_plus"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_vol_long"
+                app:layout_constraintTop_toTopOf="@+id/novexb_ch_long" />
+
+            <ImageButton
+                android:id="@+id/novexb_vol"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_vol"
+                app:layout_constraintBottom_toBottomOf="@+id/novexb_vol_long"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_vol_long"
+                app:layout_constraintTop_toTopOf="@+id/novexb_vol_long" />
+
+            <ImageButton
+                android:id="@+id/novexb_vol_minus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_minus"
+                app:layout_constraintBottom_toBottomOf="@+id/novexb_ch_long"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_vol_long" />
+
+            <ImageButton
+                android:id="@+id/novexb_ch_long"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/b_long_vol_ch"
+                app:layout_constraintBottom_toBottomOf="@+id/novexnum7a"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/novexnum1a" />
+
+            <ImageButton
+                android:id="@+id/novexb_ch_plus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_plus"
+                app:layout_constraintStart_toStartOf="@+id/novexb_ch_long"
+                app:layout_constraintTop_toTopOf="@+id/novexb_ch_long" />
+
+            <ImageButton
+                android:id="@+id/novexb_ch_minus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_minus"
+                app:layout_constraintBottom_toBottomOf="@+id/novexb_ch_long"
+                app:layout_constraintStart_toStartOf="@+id/novexb_ch_long" />
+
+            <ImageButton
+                android:id="@+id/novexchlist"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_chlist"
+                app:layout_constraintEnd_toStartOf="@+id/novexmenu"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexmenu"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_menu"
+                app:layout_constraintEnd_toStartOf="@+id/novexpict"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/novexchlist"
+                app:layout_constraintTop_toTopOf="@+id/novexchlist"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexinfo"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_info"
+                app:layout_constraintEnd_toStartOf="@+id/novexepg"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/novexpict"
+                app:layout_constraintTop_toTopOf="@+id/novexchlist"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexpict"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_pict"
+                app:layout_constraintEnd_toStartOf="@+id/novexinfo"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/novexmenu"
+                app:layout_constraintTop_toTopOf="@+id/novexchlist"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/novexepg"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_epg"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/novexinfo"
+                app:layout_constraintTop_toTopOf="@+id/novexchlist"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <TextView
+                android:id="@+id/novextextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CH"
+                android:textAlignment="center"
+                android:textColor="#D8D8D8"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="@+id/novexb_ch_long"
+                app:layout_constraintEnd_toEndOf="@+id/novexb_ch_long"
+                app:layout_constraintStart_toStartOf="@+id/novexb_ch_long"
+                app:layout_constraintTop_toTopOf="@+id/novexb_ch_long" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

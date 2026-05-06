@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.Fragment1">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0E0D0D"
+        tools:context=".MainActivity">
+
+        <ImageButton
+            android:id="@+id/combiPwrBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/red"
+            android:src="@drawable/ic_power_white_24dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/ramka"
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="26dp"
+            android:background="@drawable/control_frame"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/combiMuteBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/b_mute"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/combiPwrBtn" />
+
+        <ImageButton
+            android:id="@+id/combiUpBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/b_arrow_up"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toStartOf="@+id/combiMuteBtn"
+            app:layout_constraintStart_toEndOf="@+id/combiPwrBtn"
+            app:layout_constraintTop_toTopOf="@+id/combiPwrBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/combiOkBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/b_ok"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="@+id/combiUpBtn"
+            app:layout_constraintStart_toStartOf="@+id/combiUpBtn"
+            app:layout_constraintTop_toBottomOf="@+id/combiUpBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/combiDownBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/b_arrow_down"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="@+id/combiOkBtn"
+            app:layout_constraintStart_toStartOf="@+id/combiOkBtn"
+            app:layout_constraintTop_toBottomOf="@+id/combiOkBtn" />
+
+        <ImageButton
+            android:id="@+id/combiLeftBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/b_arrow_left"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toStartOf="@+id/combiOkBtn"
+            app:layout_constraintTop_toTopOf="@+id/combiOkBtn" />
+
+        <ImageButton
+            android:id="@+id/combiRightBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/b_arrow_right"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toEndOf="@+id/combiOkBtn"
+            app:layout_constraintTop_toTopOf="@+id/combiOkBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+        <ImageButton
+            android:id="@+id/combiBackBtn"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/b_return"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="@+id/ramka"
+            app:layout_constraintEnd_toEndOf="@+id/combiMuteBtn"
+            app:layout_constraintStart_toStartOf="@+id/combiMuteBtn"
+            app:layout_constraintTop_toBottomOf="@+id/combiOkBtn"
+            tools:ignore="SpeakableTextPresentCheck" />
+
+
+        <ImageView
+            android:id="@+id/smartBoxOnOf"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/b_exit"
+            app:layout_constraintBottom_toBottomOf="@+id/ramka"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/combiDownBtn" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ramka"
+            tools:layout_editor_absoluteX="197dp">
+
+            <ImageButton
+                android:id="@+id/num1a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_1"
+                app:layout_constraintEnd_toStartOf="@+id/num2a"
+                app:layout_constraintTop_toTopOf="@+id/num2a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num2a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num3a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_3"
+                app:layout_constraintStart_toEndOf="@+id/num2a"
+                app:layout_constraintTop_toTopOf="@+id/num2a" />
+
+            <ImageButton
+                android:id="@+id/num5a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_5"
+                app:layout_constraintEnd_toEndOf="@+id/num2a"
+                app:layout_constraintStart_toEndOf="@+id/num1a"
+                app:layout_constraintStart_toStartOf="@+id/num2a"
+                app:layout_constraintTop_toBottomOf="@+id/num2a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num4a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_4"
+                app:layout_constraintEnd_toStartOf="@+id/num5a"
+                app:layout_constraintTop_toTopOf="@+id/num5a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num7a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/b_7"
+                app:layout_constraintEnd_toStartOf="@+id/num8a"
+                app:layout_constraintTop_toTopOf="@+id/num8a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num8a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_8"
+                app:layout_constraintEnd_toEndOf="@+id/num5a"
+                app:layout_constraintStart_toStartOf="@+id/num5a"
+                app:layout_constraintTop_toBottomOf="@+id/num5a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num9a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_9"
+                app:layout_constraintStart_toEndOf="@+id/num8a"
+                app:layout_constraintTop_toTopOf="@+id/num8a" />
+
+            <ImageButton
+                android:id="@+id/num0a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/b_0"
+                app:layout_constraintEnd_toEndOf="@+id/num8a"
+                app:layout_constraintStart_toStartOf="@+id/num8a"
+                app:layout_constraintTop_toBottomOf="@+id/num8a"
+                tools:ignore="SpeakableTextPresentCheck" />
+
+            <ImageButton
+                android:id="@+id/num6a"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/b_6"
+                app:layout_constraintStart_toEndOf="@+id/num5a"
+                app:layout_constraintTop_toTopOf="@+id/num5a" />
+
+            <ImageButton
+                android:id="@+id/b_vol_long"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/b_long_vol_ch"
+                app:layout_constraintBottom_toBottomOf="@+id/num9a"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/num3a" />
+
+            <ImageButton
+                android:id="@+id/b_vol_plus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_plus"
+                app:layout_constraintEnd_toEndOf="@+id/b_vol_long"
+                app:layout_constraintTop_toTopOf="@+id/b_ch_long" />
+
+            <ImageButton
+                android:id="@+id/b_vol"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_vol"
+                app:layout_constraintBottom_toBottomOf="@+id/b_vol_long"
+                app:layout_constraintEnd_toEndOf="@+id/b_vol_long"
+                app:layout_constraintTop_toTopOf="@+id/b_vol_long" />
+
+            <ImageButton
+                android:id="@+id/b_vol_minus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_minus"
+                app:layout_constraintBottom_toBottomOf="@+id/b_ch_long"
+                app:layout_constraintEnd_toEndOf="@+id/b_vol_long" />
+
+
+            <ImageButton
+                android:id="@+id/b_ch_long"
+                android:layout_width="56dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/b_long_vol_ch"
+                app:layout_constraintBottom_toBottomOf="@+id/num7a"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/num1a" />
+
+            <ImageButton
+                android:id="@+id/b_ch_plus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_plus"
+                app:layout_constraintStart_toStartOf="@+id/b_ch_long"
+                app:layout_constraintTop_toTopOf="@+id/b_ch_long" />
+
+            <ImageButton
+                android:id="@+id/b_ch_minus"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/b_long_minus"
+                app:layout_constraintBottom_toBottomOf="@+id/b_ch_long"
+                app:layout_constraintStart_toStartOf="@+id/b_ch_long" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CH"
+                android:textAlignment="center"
+                android:textColor="#D8D8D8"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="@+id/b_ch_long"
+                app:layout_constraintEnd_toEndOf="@+id/b_ch_long"
+                app:layout_constraintStart_toStartOf="@+id/b_ch_long"
+                app:layout_constraintTop_toTopOf="@+id/b_ch_long" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

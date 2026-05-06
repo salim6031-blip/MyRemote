@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Пульт</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="cancel">отмена</string>
+    <string name="save">сохранить</string>
+    <string name="scanTime">Время сканирования (мин)</string>
+    <string name="stepMenu">Шагов меню (SOURCE)</string>
+    <string name="volume_1_2_3">Громкость 1-2-3</string>
+    <string name="autoOff">Автооткл. (мин)</string>
+    <string name="vol_3">громкость-3</string>
+    <string name="vol_2">громкость-2</string>
+    <string name="vol_1">громкость-1</string>
+    <string name="auto_time">auto time</string>
+    <string name="max_volume">max volume</string>
+    <string name="min_volume">min volume</string>
+    <string name="vol_max">Громкость max</string>
+    <string name="vol_min">Громкость min</string>
+    <string name="scan_period">Период сканирования (сек)</string>
+
+    <string name="pultCombiSat">Комби SAT</string>
+    <string name="pultCombiSmart">Комби Smart</string>
+    <string name="pultStarTrack">StarTrack</string>
+    <string name="pultTvHisense">Hisense-TV</string>
+    <string name="pultAndroidBox">AndroidBox</string>
+    <string name="pultTvLg">LG-TV</string>
+    <string name="pultBtSpeaker">BT Speaker</string>
+    <string name="neoline">NeoLine</string>
+</resources>
